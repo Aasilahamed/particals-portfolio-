@@ -1,0 +1,5 @@
+{
+  "name": "Magical Particle Hero",
+  "description": "An interactive hero section featuring 3D particle text that dissolves and reassembles based on cursor interaction, powered by Gemini for custom magic phrases.",
+  "requestFramePermissions": []
+}
